@@ -11,3 +11,4 @@
 - Prevent player-level leakage; assess draft-class generalization where feasible. Keep final evaluation data untouched during selection.
 - Compare models on identical cohorts. Check uncertainty, repeated-measure dependence, playing opportunity, and feature reliability.
 - Report negative results and limitations. Do not present observational associations as causal findings.
+- For speed metrics in visuals/analyses, use mph as the base display unit (convert from yd/s on the fly: `mph = s * (3600 / 1760)`); do not relabel stored yd/s data as mph.
